@@ -1,0 +1,8 @@
+{
+  "id": "speedtest",
+  "name": "Linux-Monitor Speedtest",
+  "version": "v1.0.0",
+  "category": "Réseau",
+  "repo": "Tools-Linux/Linux-Monitor-Speedtest",
+  "description": "Test de débit Internet (Download, Upload, Ping, Jitter) à la demande ou planifié (6h / 12h / 24h) avec historique graphique."
+}
