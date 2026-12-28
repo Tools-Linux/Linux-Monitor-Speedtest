@@ -15,3 +15,8 @@ Module officiel **Tools-Linux** de mesure de bande passante et qualité réseau 
 ## Contribuer
 
 Les contributions sont les bienvenues ! Consultez [CONTRIBUTING.md](CONTRIBUTING.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) et [SECURITY.md](SECURITY.md).
+---
+
+## Licence
+
+Copyright © 2026 **Tools-Linux**. Distribué sous licence [MIT](LICENSE).
